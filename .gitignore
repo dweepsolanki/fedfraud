@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+pycache/
+*.pyc
+
+# Model Artifacts
+.joblib
+
+# macOS
+.DS_Store
+._
+__MACOSX/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Environment Files
+.env
+
+# Temporary Files
+*.tmp
+*.temp

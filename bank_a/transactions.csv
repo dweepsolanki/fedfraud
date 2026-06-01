@@ -1,0 +1,11 @@
+account_id,amount,merchant_category,country,is_fraud
+acc_a_1,1200,online,IN,0
+acc_a_2,5000,electronics,IN,1
+acc_a_3,300,groceries,IN,0
+acc_a_4,9000,luxury,US,1
+acc_a_5,1500,online,IN,0
+acc_a_6,25000,wire_transfer,SG,1
+acc_a_7,200,groceries,IN,0
+acc_a_8,8000,online,IN,1
+acc_a_9,450,utilities,IN,0
+acc_a_10,12000,wire_transfer,UK,1
